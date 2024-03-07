@@ -14,11 +14,11 @@ Jika A > B, maka
 
 Algoritma ini berfungsi untuk membandingkan dua bilangan, A dan B. Jika A lebih besar dari B, maka algoritma akan mengeluarkan output bahwa A adalah bilangan terbesar. Namun, jika A tidak lebih besar dari B, maka algoritma akan menyatakan bahwa B adalah bilangan terbesar.
 
-# Input dua bilangan
+Input dua bilangan
 A = float(input("Masukkan bilangan pertama (A): "))
 B = float(input("Masukkan bilangan kedua (B): "))
 
-# Membandingkan dan menampilkan bilangan terbesar
+Membandingkan dan menampilkan bilangan terbesar
 if A > B:
     print("Bilangan terbesar adalah", A)
 else:
@@ -46,7 +46,7 @@ def linear_search(kumpulan_data, elemen_yang_dicari):
             return indeks  # Elemen ditemukan, kembalikan indeks
     return -1  # Elemen tidak ditemukan
 
-# Contoh penggunaan
+Contoh penggunaan
 data = [1, 3, 5, 7, 9, 11, 13]
 elemen = 7
 
