@@ -1,5 +1,5 @@
 Welcome to the Data-sains
-### Algoritma
+# Algoritma
 Algoritma merupakan serangkaian langkah-langkah atau aturan yang ditentukan secara jelas dan sistematis untuk menyelesaikan suatu masalah atau mengeksekusi suatu tugas. Algoritma digunakan dalam berbagai bidang, termasuk matematika, ilmu komputer, pemrograman, dan masalah-masalah lain yang memerlukan pemecahan langkah demi langkah
 
 Algoritma ini dapat diimplementasikan dalam banyak bahasa pemrograman, seperti Python, C++, Java, dan lainnya. Berikut adalah contoh algoritma pseudocode:
